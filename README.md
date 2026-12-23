@@ -1,57 +1,63 @@
-# Koussay Belhouchet
+<h1><picture>
+  <source media="(max-width: 700px)" srcset="assets/hero-phone.svg">
+  <img src="assets/hero.svg" width="100%" alt="Hi there, I'm Koussay Belhouchet, Cloud, DevOps and Platform Engineer">
+</picture></h1>
 
-**Cloud, DevOps and Platform Engineer.** I build Kubernetes platforms that are delivered from Git, secured by
-policy and monitored from the start.
+## 👨‍💻 About me
 
-I graduated in 2026 with an engineering degree in cloud computing from ESPRIT, Tunisia, and completed three
-engineering internships along the way. **I am looking for a full-time DevOps, Platform or SRE role**, and I am
-open to relocation and remote work.
+<img align="right" width="400" src="assets/terminal.svg" alt="A terminal that prints my profile: focus on cloud, DevOps and platform, ESPRIT 2026, open to relocation and remote work, ready to deploy">
 
-[Portfolio](https://koussaybelhouchet.engineer) ·
-[LinkedIn](https://www.linkedin.com/in/belhouchet-koussay) ·
-[Email](mailto:belhouchetkoussay@gmail.com)
+- 🎓 Cloud computing engineer, graduated from **ESPRIT, Tunisia** in 2026
+- ☁️ I build infrastructure as code, Kubernetes platforms and secure delivery pipelines
+- 💼 Looking for a **full-time DevOps, Platform or SRE role**
+- 🌍 Open to relocation and remote work
+- 🗣️ Arabic (native), French and English (professional)
+- 🌐 Case studies, a demo film and my CV: **[koussaybelhouchet.engineer](https://koussaybelhouchet.engineer)**
 
-<a href="https://koussaybelhouchet.engineer">
-  <img src="assets/portfolio.jpg" alt="My portfolio: case studies, a demo film and my CV" width="100%">
-</a>
+<a href="https://www.linkedin.com/in/belhouchet-koussay"><img src="assets/button-linkedin.svg" height="44" alt="LinkedIn"></a>
+<a href="mailto:belhouchetkoussay@gmail.com"><img src="assets/button-email.svg" height="44" alt="Email"></a>
 
-## Selected work
+<br clear="right">
 
-### [NEXUS](https://github.com/koussayx8/nexus-platform): Kubernetes incident response with an untrusted AI
+## ⚒️ Tech stack
 
-NEXUS detects a fault in a running service, asks an AI model for a repair, and lets Kubernetes itself decide
-whether that repair may happen. The model never holds the authority to change the cluster. I built it alone, as
-my end-of-studies project at IOLABS Technologies.
+<p><picture>
+  <source media="(max-width: 700px)" srcset="assets/stack-phone.svg">
+  <img src="assets/stack.svg" width="100%" alt="Containers and GitOps: Kubernetes, Docker, Helm, Argo CD. Cloud and automation: AWS, Terraform, Ansible, OpenStack. CI/CD and security: GitHub Actions, Jenkins, Trivy, SonarQube. Monitoring: Prometheus, Grafana. Code and system: Bash, Java, Spring Boot, Angular, Linux. Databases: PostgreSQL, MySQL, MongoDB.">
+</picture></p>
 
-- In a pilot of 20 test attempts, all 23 changes made to the cluster stayed inside the allowed limits.
-- In a recorded run with its rule-based adviser, a frozen service was repaired and verified 2 min 34 s after
-  detection.
-- Every image is scanned, signed and deployed by its digest.
+## 🚀 Selected projects
 
-`Kubernetes` `Python` `Argo CD` `Kyverno` `Prometheus` `GitHub Actions` `Cosign`
+<p><a href="https://github.com/koussayx8/nexus-platform"><picture>
+  <source media="(max-width: 700px)" srcset="assets/project-nexus-phone.svg">
+  <img src="assets/project-nexus.svg" width="100%" alt="NEXUS: Kubernetes incident response where the AI can ask for a repair but never holds the authority to act">
+</picture></a></p>
 
-### [AWS EKS platform](https://github.com/koussayx8/devops-platform-infra): Terraform and GitOps
+<p><a href="https://github.com/koussayx8/devops-platform-infra"><picture>
+  <source media="(max-width: 700px)" srcset="assets/project-hydatis-phone.svg">
+  <img src="assets/project-hydatis.svg" width="100%" alt="AWS EKS platform: reusable Terraform modules for a network and an EKS cluster, delivered from Git with Argo CD">
+</picture></a></p>
 
-Reusable Terraform modules for a network over two availability zones and an EKS cluster with private nodes.
-Argo CD delivers the application, and Prometheus and Grafana monitor it. From my internship at HYDATIS.
+<p><a href="https://github.com/koussayx8/Kubernetes-Deployment"><picture>
+  <source media="(max-width: 700px)" srcset="assets/project-openstack-phone.svg">
+  <img src="assets/project-openstack.svg" width="100%" alt="Outdoors on Kubernetes: manifests for seven Spring Boot services that ran on a private OpenStack cloud">
+</picture></a></p>
 
-`AWS` `Terraform` `EKS` `Argo CD` `Prometheus` `Grafana`
+## 🌱 My path
 
-### [Outdoors on Kubernetes](https://github.com/koussayx8/Kubernetes-Deployment): microservices on a private cloud
+<p><picture>
+  <source media="(max-width: 700px)" srcset="assets/journey-phone.svg">
+  <img src="assets/journey.svg" width="100%" alt="My path as a Git history. ESPRIT engineering degree from 2021. IOLABS internship, July to August 2024. OpenStack private cloud, November 2024 to May 2025. HYDATIS internship, July to August 2025. NEXUS at IOLABS, April to October 2026. Graduated in 2026.">
+</picture></p>
 
-Manifests for an application with seven Spring Boot services, from a seven-person project that built a private
-OpenStack cloud. I led the provisioning of its Kubernetes clusters with Ansible and Heat.
+## 📊 GitHub activity
 
-`Kubernetes` `OpenStack` `Ansible` `Spring Boot` `Angular` `MySQL`
+<p><picture>
+  <source media="(max-width: 700px)" srcset="assets/activity-phone.svg">
+  <img src="assets/activity.svg" width="100%" alt="My commits per week in 2026 in the public repositories on this page, with a peak of 243 in the week before the NEXUS pilot">
+</picture></p>
 
-## What I work with
+## 🤝 Let's work together
 
-| Area | Tools |
-| --- | --- |
-| **Kubernetes and GitOps** | Kubernetes (EKS, k3s), Helm, Kustomize, Argo CD, Kyverno, operators with kopf, Docker |
-| **Cloud and infrastructure as code** | AWS (EKS, EC2, VPC, ALB, S3), Terraform, Ansible, OpenStack |
-| **CI/CD and security** | GitHub Actions, Jenkins, Trivy, Semgrep, GitLeaks, Cosign, SonarQube |
-| **Observability** | Prometheus, Alertmanager, Grafana |
-| **Programming and data** | Bash, Java with Spring Boot, PostgreSQL, MongoDB, Linux |
-
-I speak Arabic (native), French and English (both at a professional level).
+If your team builds or runs platforms, [write to me](mailto:belhouchetkoussay@gmail.com) or
+[connect on LinkedIn](https://www.linkedin.com/in/belhouchet-koussay).
